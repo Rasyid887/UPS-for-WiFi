@@ -1,5 +1,9 @@
 # Histories
 .history/
 
+# Hardware
+*.kicad_pro.lck
+*.kicad_sch.lck
+
 # Others
 note.*
