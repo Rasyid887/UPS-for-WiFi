@@ -4,6 +4,8 @@
 # Hardware
 *.kicad_pro.lck
 *.kicad_sch.lck
+datasheet/
+addToKicad/
 
 # Others
 note.*
